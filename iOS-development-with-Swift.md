@@ -1,6 +1,7 @@
 # General Application Architecture
 
 ## App Delegate
+App Delegate serves two primary function. It first creates an entry point to your app, and then it a run loop that delivers input events to your app (kinda like main in C++/Java). You'll notice that the App Delegate class has a UIApplicationMain Attribute. An object with this attribute creates an application object (which is then responsible for managing the life cycle of the app)
 ## Views
 ## View Controller
 ## Data Model
